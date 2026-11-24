@@ -26,8 +26,8 @@ video_teaser:
 video_paper:
 website_project: https://microsoft.github.io/flint-chart/
 website_repo: https://github.com/microsoft/flint-chart
-talk_slides:
-talk_video:
+talk_slides: https://microsoft.github.io/flint-chart/#/talk/vis-2026
+talk_video: flint-talk.mkv
 
 thumbnail: thumbnail.png
 imgteaser:
@@ -49,7 +49,7 @@ We've already started to integrate Flint in our own applications and work, and a
 
 Check out [the project website](https://microsoft.github.io/flint-chart/) for examples and documentation, and don't miss the [gallery](https://microsoft.github.io/flint-chart/#/gallery/vegalite).  Flint is available both as a npm library and a MCP server.
 
-*This work will be presented at [IEEE VIS 2026](http://ieeevis.org/year/2026/welcome) in Boston, Massachusetts, USA.*
+*[This work was presented](https://ieeevis.org/year/2026/program/content/1b804d0d-569b-41ed-83cb-a02943da6617/) at [IEEE VIS 2026](http://ieeevis.org/year/2026/welcome) in Boston, Massachusetts, USA.*
 
 Selected buzz:
 
