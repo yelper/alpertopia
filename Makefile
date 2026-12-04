@@ -16,7 +16,7 @@ upgrade:
 
 
 s serve:
-	bundle exec jekyll serve --trace --livereload --force-polling
+	bundle exec jekyll serve --trace --livereload --force-polling --future
 
 build:
 	JEKYLL_ENV=production bundle exec jekyll build --trace
